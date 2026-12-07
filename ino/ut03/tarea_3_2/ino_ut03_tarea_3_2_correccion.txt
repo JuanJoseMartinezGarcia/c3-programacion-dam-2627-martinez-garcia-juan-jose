@@ -1,0 +1,66 @@
+CALIFICACIÓN TOTAL: 6,25 / 10 puntos
+
+Alumno: Juan José Martínez García
+Grupo: DAM
+Tarea: UT03 INO - Tarea 3.2
+Archivo revisado: tarea_3_2.ino
+
+Juan José, has identificado el archivo, inicializado el estado y preparado la detección del botón. Se reconocen también las salidas de los cinco modos. El problema principal es que el for crea otro estado local y recorre todos sus valores con una sola pulsación: no conservas un único modo hasta la siguiente pulsación.
+
+CRITERIOS Y PUNTUACIÓN
+
+Orden DAM: 0 = EST_APAGADO; 1 = EST_FIJO_1 (solo LED1); 2 = EST_FIJO_2 (ambos LED); 3 = EST_PARPADEO_1 (simultáneo); 4 = EST_PARPADEO_2 (alterno).
+
+b) Identificar al autor: 0,50 / 0,50 puntos.
+b.1) Nombre completo como comentario: 0,50 / 0,50. Incluyes tu nombre y apellidos completos en la primera línea.
+
+c) Crear CheckBtn1(): 1,50 / 1,50 puntos.
+c.1) Esqueleto de CheckBtn1(): 0,30 / 0,30. Defines void CheckBtn1(), sin parámetros ni valor de retorno.
+c.2) Ubicación del método: 0,20 / 0,20. El método está al final del archivo, después de EsperaBtn1().
+c.3) Detección de pulsación: 0,50 / 0,50. Compruebas !digitalRead(BTN1), que detecta LOW con INPUT_PULLUP.
+c.4) Espera de liberación: 0,50 / 0,50. Invocas EsperaBtn1() al final del bloque de pulsación y el método de espera está correctamente implementado. El recorrido del for se valora en f), sin volver a penalizarlo aquí.
+
+d) Declarar e inicializar el estado: 0,75 / 1,00 puntos.
+d.1) Declaración global de estado: 0,25 / 0,50. Declaras estado en ámbito global, pero utilizas int (línea 16), no el byte solicitado. Se reconoce el ámbito correcto con la mitad de la puntuación.
+d.2) Inicialización del estado: 0,50 / 0,50. En setup() asignas estado = EST_APAGADO (línea 20), con la constante adecuada.
+
+e) Comprobar el botón desde loop(): 1,00 / 1,00 puntos.
+e.1) Invocación desde loop(): 0,50 / 0,50. Llamas a CheckBtn1() desde loop() (línea 36).
+e.2) Ubicación de la invocación: 0,50 / 0,50. La llamada está justo después de delay(10), fuera de condiciones.
+
+f) Cambiar el estado con el botón: 0,25 / 1,50 puntos.
+f.1) Incremento del estado: 0,25 / 0,50. El for contiene un incremento válido de su contador estado, pero esa variable es local y oculta la global. Además, recorre 0..4 dentro de una sola pulsación, en vez de avanzar un único estado persistente. Se reconoce el incremento parcial.
+f.2) Vuelta a cero: 0,00 / 0,50. El for termina cuando su contador llega a 5 y crea otro contador desde 0 en la siguiente llamada. No implementa el ciclo persistente 0,1,2,3,4,0 por pulsaciones sucesivas.
+f.3) Cambio de estado asociado a la pulsación: 0,00 / 0,50. No hay una actualización válida del estado global asociada a cada pulsación. El descuento se debe al contador local y al recorrido completo del for, no al orden respecto a la espera.
+
+g) Controlar las luces según el estado: 2,25 / 4,50 puntos.
+Observación global del apartado g): El análisis de los estados está dentro de CheckBtn1(), condicionado al botón y al for, en lugar de ejecutarse incondicionalmente desde loop() o desde un método dedicado a las luces llamado desde él. Por esta ubicación se descuenta 0,10 en cada criterio de g), 0,50 en total. Las comparaciones utilizan literales 0..4: se descuenta otro 0,10 en cada criterio, con el máximo total de 0,50 por esa circunstancia. El delay(100) anterior a los casos afecta también a los modos fijos: supone un único descuento de 0,25 por alumno, registrado en g.2). Los demás descuentos corresponden a las fases incompletas de parpadeo. Todas estas cantidades ya están incluidas en las puntuaciones de cada línea.
+g.1) Estado 0: ambos LED apagados: 0,30 / 0,50. Las salidas LOW/LOW son correctas. Base 0,50; se descuentan 0,10 por la ubicación del control y 0,10 por seleccionar el estado con el literal 0.
+g.2) Estado 1: solo LED1 encendido: 0,30 / 0,75. Las salidas HIGH/LOW son correctas. Base 0,75; se descuentan 0,10 por la ubicación, 0,10 por el literal 1 y el descuento único de 0,25 por esperas innecesarias. El delay(100) del for también retrasa este modo fijo; no se vuelve a descontar por la misma espera en g.3).
+g.3) Estado 2: ambos LED encendidos: 0,55 / 0,75. Las salidas HIGH/HIGH son correctas. Base 0,75; se descuentan 0,10 por la ubicación y 0,10 por el literal 2. La espera innecesaria ya se ha valorado una sola vez en g.2).
+g.4) Estado 3: parpadeo simultáneo: 0,55 / 1,25. Escribes las fases HIGH/HIGH y LOW/LOW y una espera BLINK_MS. Falta mantener la fase apagada con otra espera antes de pasar al siguiente estado. Se reconoce la secuencia parcial con base 0,75; se descuentan 0,10 por la ubicación y 0,10 por el literal 3.
+g.5) Estado 4: parpadeo alterno: 0,55 / 1,25. Escribes LOW/HIGH y HIGH/LOW, pero falta la espera BLINK_MS tras la segunda fase. Se reconoce la secuencia parcial con base 0,75; se descuentan 0,10 por la ubicación y 0,10 por el literal 4.
+
+SUMA: 0,50 + 1,50 + 0,75 + 1,00 + 0,25 + 2,25 = 6,25 puntos.
+
+ORIENTACIONES PARA REVISAR TU SOLUCIÓN
+
+1. Sustituye int estado; por byte estado;. Conserva la inicialización con EST_APAGADO.
+
+2. Elimina el for y su declaración local de estado. Dentro del if de pulsación, incrementa una vez la variable global, vuelve a EST_APAGADO si supera EST_PARPADEO_2 y espera la liberación. Puedes actualizar antes o después de EsperaBtn1().
+
+3. Lleva los cinco casos a loop() o a un método dedicado llamado incondicionalmente desde loop(). Cada pulsación debe elegir un modo que se mantenga hasta la siguiente.
+
+4. Añade BLINK_MS tras la segunda fase de cada parpadeo y retira delay(100) del recorrido de estados. Las esperas de parpadeo sí son necesarias; las de los modos fijos reciben el descuento único ya indicado.
+
+5. Utiliza EST_APAGADO, EST_FIJO_1, EST_FIJO_2, EST_PARPADEO_1 y EST_PARPADEO_2 en las comparaciones de los modos, en lugar de 0..4. El descuento por literales solo se aplica a g), con 0,10 por criterio y máximo 0,50.
+
+6. Cuida la indentación de CheckBtn1() (líneas 74-110): los if de las luces están dentro del for, pero no se aprecia un nivel de sangrado adicional. Alinea sus llaves y sangra las instrucciones de cada bloque de forma uniforme. Es importante para entender qué depende del for y detectar errores al modificar el código; no se añade descuento por formato.
+
+7. Retira el bloque original de parpadeo al pulsar que permanece en loop(): puede añadir destellos ajenos al modo y otra espera de liberación.
+
+CRITERIO Y ALCANCE DE LA REVISIÓN
+Se acepta actualizar el estado antes o después de esperar la liberación. Se reconoce la llamada de espera por separado de los errores de detección; una llamada escrita pero comentada puede obtener la mitad de su criterio. Las omisiones aisladas de punto y coma se señalan sin descuento, pero no se ignoran errores importantes de sintaxis o de control.
+El control de luces debe ejecutarse incondicionalmente desde loop() o mediante un método dedicado: su ubicación incorrecta descuenta 0,10 en cada criterio de g). Los literales solo se penalizan en el análisis de estados para controlar las luces: 0,10 por criterio de g), máximo 0,50 por alumno. En la inicialización, la comprobación del límite y la vuelta a cero se recomienda usar constantes sin descuento por literales. Las esperas innecesarias de modos fijos suponen un único descuento de 0,25 por alumno, registrado una sola vez en el desglose. No se penalizan el delay(10) inicial ni las esperas necesarias de parpadeo.
+Se reconocen por separado los apartados correctos y los avances parciales, sin añadir una penalización global por errores ya valorados ni bajar de 0 en ningún criterio. Las recomendaciones de indentación no añaden descuentos. Todos los ajustes ya están incluidos en las puntuaciones.
+Revisión estática del .ino mediante lectura y seguimiento de condiciones, cambios de estado y salidas, conforme al enunciado DAM y a los criterios acordados. No se ha compilado ni ejecutado en simulador o placa. El archivo fuente original se conserva sin cambios.
