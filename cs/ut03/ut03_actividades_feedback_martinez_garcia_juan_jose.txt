@@ -1,0 +1,266 @@
+UT03 - FEEDBACK DE LAS ACTIVIDADES
+Alumno: Juan José Martínez García
+Grupo: DAM
+
+Las notas de cada actividad o tanda están expresadas sobre 5 puntos.
+Este documento recoge las once actividades de C# y las seis tandas de
+Arduino, con sus calificaciones y comentarios.
+
+RESUMEN DE CALIFICACIONES
+------------------------
+C# - Actividad 3.1: 4 / 5
+C# - Actividad 3.2: 5 / 5
+C# - Actividad 3.3: 5 / 5
+C# - Actividad 3.4: 5 / 5
+C# - Actividad 3.5: 5 / 5
+C# - Actividad 3.6: 5 / 5
+C# - Actividad 3.7: 5 / 5
+C# - Actividad 3.8: 5 / 5
+C# - Actividad 3.9: 5 / 5
+C# - Actividad 3.10: 4,5 / 5
+C# - Actividad 3.11: 5 / 5
+Arduino - Tanda 1 (actividad INO 3.1): 5 / 5
+Arduino - Tanda 2 (actividad INO 3.2): 4,75 / 5
+Arduino - Tanda 3 (actividad INO 3.3): 4 / 5
+Arduino - Tanda 4 (actividad INO 3.4): 5 / 5
+Arduino - Tanda 5 (actividad INO 3.5): 5 / 5
+Arduino - Tanda 6 (actividad INO 3.6): 0 / 5
+
+Media de las actividades: 9,09/10 (30% del RA3)
+Media aritmética de las 17 calificaciones, multiplicada por 2.
+Cada tanda de Arduino aporta una nota al promedio, con el mismo peso que
+cada actividad de C#. Las tareas se califican por separado.
+
+ACTIVIDADES DE C#
+
+======================================================================
+C# - ACTIVIDAD 3.1 - CALIFICACIÓN: 4 / 5
+======================================================================
+La lectura y el orden del mensaje son correctos, pero con dos números
+iguales se muestran INCORRECTO e IGUALES: el segundo if es independiente.
+Integra los tres casos en una misma cadena o restringe el error al caso
+mayor. Falta también el csproj de la actividad. Máximo 4 por ruta
+alternativa: cs/ut03/Actividad 3.1/Actividad 3.1.cs.
+
+Sin máximo por fecha: la solución difiere de la de referencia.
+
+======================================================================
+C# - ACTIVIDAD 3.2 - CALIFICACIÓN: 5 / 5
+======================================================================
+Signo, cero, valor positivo, paridad y múltiplos de diez correctamente
+resueltos.
+
+======================================================================
+C# - ACTIVIDAD 3.3 - CALIFICACIÓN: 5 / 5
+======================================================================
+Longitud mínima, presencia de mayúsculas y minúsculas y confirmación
+condicionada correctamente resueltas.
+
+======================================================================
+C# - ACTIVIDAD 3.4 - CALIFICACIÓN: 5 / 5
+======================================================================
+Switch, constantes de valoración, salida y control del rango correctamente
+resueltos.
+
+======================================================================
+C# - ACTIVIDAD 3.5 - CALIFICACIÓN: 5 / 5
+======================================================================
+Recorrido mediante for desde 1 hasta el límite introducido, incluido,
+correctamente resuelto.
+
+======================================================================
+C# - ACTIVIDAD 3.6 - CALIFICACIÓN: 5 / 5
+======================================================================
+Base seleccionable, acumulación de suma y producto y salida final
+correctamente resueltas.
+
+======================================================================
+C# - ACTIVIDAD 3.7 - CALIFICACIÓN: 5 / 5
+======================================================================
+Lectura de positivos, sumatorio, contador, media decimal y redondeo
+correctamente resueltos.
+
+======================================================================
+C# - ACTIVIDAD 3.8 - CALIFICACIÓN: 5 / 5
+======================================================================
+Intervalo, constantes, recorrido while, divisibilidad y recuento
+correctamente resueltos.
+
+======================================================================
+C# - ACTIVIDAD 3.9 - CALIFICACIÓN: 5 / 5
+======================================================================
+Repetición de la palabra en una línea, con comas entre elementos y sin coma
+final, correctamente resuelta.
+
+======================================================================
+C# - ACTIVIDAD 3.10 - CALIFICACIÓN: 4,5 / 5
+======================================================================
+El recorte de ambos extremos funciona con palabras de dos o más letras, pero
+una palabra inicial de una sola letra provoca un Substring con longitud
+negativa o índice fuera de rango: do-while ejecuta el cuerpo antes de
+comprobar la condición. Comprueba Length dentro del cuerpo antes de
+recortar. Se admite detener el recorte cuando queda una letra, sin un
+descuento adicional. Sin límite por fecha: la solución difiere de la de
+referencia.
+
+======================================================================
+C# - ACTIVIDAD 3.11 - CALIFICACIÓN: 5 / 5
+======================================================================
+Tabla del 1 al 10, validación de rango y texto, y repetición hasta una
+entrada válida correctamente resueltas. Sin límite por fecha: la solución
+difiere de la de referencia.
+
+TANDAS DE ARDUINO
+
+======================================================================
+ARDUINO - TANDA 1 (ACTIVIDAD INO 3.1) - CALIFICACIÓN: 5 / 5
+======================================================================
+Media de los seis ejercicios con el mismo peso. Sin límite temporal: la
+tanda contiene una solución diferente de la de referencia, aunque algún
+ejercicio aislado coincida.
+
+Se recuperan ejercicios en versiones históricas de un único archivo, sin
+exigir que se conserven simultáneamente los seis archivos.
+
+Ejercicio 1 - Valoración: 5 / 5
+Respuestas de comprensión presentes; se acepta su distribución entre
+comentarios de línea o bloque.
+
+Ejercicio 2 - Valoración: 5 / 5
+Objetivos del ejercicio correctamente desarrollados; se aceptan soluciones
+equivalentes y las variantes de clase.
+
+Ejercicio 3 - Valoración: 5 / 5
+Objetivos del ejercicio correctamente desarrollados; se aceptan soluciones
+equivalentes y las variantes de clase.
+
+Ejercicio 4 - Valoración: 5 / 5
+Objetivos del ejercicio correctamente desarrollados; se aceptan soluciones
+equivalentes y las variantes de clase.
+
+Ejercicio 5 - Valoración: 5 / 5
+Objetivos del ejercicio correctamente desarrollados; se aceptan soluciones
+equivalentes y las variantes de clase.
+
+Ejercicio 6 - Valoración: 5 / 5
+Objetivos del ejercicio correctamente desarrollados; se aceptan soluciones
+equivalentes y las variantes de clase.
+
+======================================================================
+ARDUINO - TANDA 2 (ACTIVIDAD INO 3.2) - CALIFICACIÓN: 4,75 / 5
+======================================================================
+Se valora el programa completo más favorable, con los cuatro objetivos de
+igual peso. Sin límite temporal: hay trabajo sustancial anterior a la
+solución de referencia.
+
+El paso 4 demuestra que se puede configurar la constante y recorre el
+intervalo sin excederlo. Para dejar los valores iniciales pedidos,
+restablece SERVO_STEP a 2.
+
+Se valora el programa completo más favorable, con los cuatro objetivos de
+igual peso. Sin límite temporal: hay trabajo sustancial anterior a la
+solución de referencia. E2.3: Falta pinMode(LEDBLUE, OUTPUT); el LED azul no
+está configurado como salida. El paso 4 demuestra que se puede configurar la
+constante y recorre el intervalo sin excederlo. Para dejar los valores
+iniciales pedidos, restablece SERVO_STEP a 2.
+
+Ejercicio 1 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 2 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 3 - Valoración: 4 / 5
+Falta pinMode(LEDBLUE, OUTPUT); el LED azul no está configurado como salida.
+
+Ejercicio 4 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+======================================================================
+ARDUINO - TANDA 3 (ACTIVIDAD INO 3.3) - CALIFICACIÓN: 4 / 5
+======================================================================
+Se valora el programa completo más favorable, con cuatro ejercicios de igual
+peso. Enunciado elegido: actualizado / solución final de clase. Sin límite
+temporal: la tanda presenta una solución diferente de la de referencia.
+
+Los pines del programa (LED 2/3 y botones 4/5 activos en HIGH) no
+corresponden al diagram.json entregado, que usa LED 4/7 y botones 5/6.
+Ajuste global único de 1 punto por configuración del circuito; no se repite
+por apartado. Se reconoce la lógica de estados y la temporización con
+millis.
+
+Se valora el programa completo más favorable, con cuatro ejercicios de igual
+peso. Enunciado elegido: actualizado / solución final de clase. Sin límite
+temporal: la tanda presenta una solución diferente de la de referencia. Los
+pines del programa (LED 2/3 y botones 4/5 activos en HIGH) no corresponden
+al diagram.json entregado, que usa LED 4/7 y botones 5/6. Ajuste global
+único de 1 punto por configuración del circuito; no se repite por apartado.
+Se reconoce la lógica de estados y la temporización con millis.
+
+Ejercicio 1 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 2 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 3 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 4 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+======================================================================
+ARDUINO - TANDA 4 (ACTIVIDAD INO 3.4) - CALIFICACIÓN: 5 / 5
+======================================================================
+Se valora el programa completo más favorable, con tres ejercicios de igual
+peso. Enunciado elegido: enunciado inicial y actualizado equivalentes. Sin
+límite temporal: la tanda presenta una solución diferente de la de
+referencia.
+
+Ejercicio 1 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 2 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+Ejercicio 3 - Valoración: 5 / 5
+Objetivo acreditado en este programa.
+
+======================================================================
+ARDUINO - TANDA 5 (ACTIVIDAD INO 3.5) - CALIFICACIÓN: 5 / 5
+======================================================================
+Se valora el programa completo más favorable para el único ejercicio 5.1.
+Sin límite temporal: solución diferente de referencia; se mantiene el
+criterio favorable también en la variante con el punto y coma ausente, sin
+descuento adicional por ese punto y coma.
+
+Medir y mostrar la distancia antes del destello es una solución equivalente
+correcta.
+
+Ejercicio 1 - Valoración: 5 / 5
+La medición se actualiza y se muestra; el LED destella usando
+ESPERA_ENCENDIDO y espera apagado distancia * ESPERA_MS_POR_CM.
+
+======================================================================
+ARDUINO - TANDA 6 (ACTIVIDAD INO 3.6) - CALIFICACIÓN: 0 / 5
+======================================================================
+No se localiza trabajo evaluable del metrónomo tras revisar fuentes Arduino,
+otras rutas, referencias e historial; el programa original (incluso con sus
+erratas corregidas) y las tareas de otras tandas no acreditan estas
+actividades.
+
+Ejercicio 1 - Valoración: 0 / 5
+No se localiza esta etapa ni código que demuestre su objetivo en el
+historial o en las fuentes entregadas.
+
+Ejercicio 2 - Valoración: 0 / 5
+No se localiza esta etapa ni código que demuestre su objetivo en el
+historial o en las fuentes entregadas.
+
+Ejercicio 3 - Valoración: 0 / 5
+No se localiza esta etapa ni código que demuestre su objetivo en el
+historial o en las fuentes entregadas.
+
+Ejercicio 4 - Valoración: 0 / 5
+No se localiza esta etapa ni código que demuestre su objetivo en el
+historial o en las fuentes entregadas.

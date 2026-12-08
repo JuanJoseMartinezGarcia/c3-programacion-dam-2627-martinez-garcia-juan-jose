@@ -1,0 +1,57 @@
+UT02 - FEEDBACK DE LAS ACTIVIDADES
+Alumno: Juan José Martínez García
+Grupo: DAM
+
+Las notas de cada actividad están expresadas sobre 5 puntos.
+Este documento recoge tus calificaciones y los comentarios de las seis
+actividades.
+
+RESUMEN DE CALIFICACIONES
+------------------------
+Actividad 2.1: 3 / 5
+Actividad 2.2: 4 / 5
+Actividad 2.3: 4 / 5
+Actividad 2.4: 5 / 5
+Actividad 2.5: 5 / 5
+Actividad 2.6: 0 / 5
+
+Media de las actividades: 7,00/10
+Media aritmética de las seis actividades, multiplicada por 2.
+
+======================================================================
+ACTIVIDAD 2.1 - CALIFICACIÓN: 3 / 5
+======================================================================
+Actividad correctamente resuelta; se aceptan soluciones equivalentes y pequeñas imprecisiones de vocabulario o formato. Máximo 4 por ruta alternativa: cs/ut02/Ejercicio1/Ejercicio2_1.cs. Máximo 3 por fecha: primer trabajo con respuestas 2026-10-22T18:35:27+02:00, solución parcial de referencia 2026-10-13T16:15:52+02:00; 218.33 horas después.
+
+======================================================================
+ACTIVIDAD 2.2 - CALIFICACIÓN: 4 / 5
+======================================================================
+Actividad correctamente resuelta; se aceptan variantes equivalentes de operaciones, nombres, salida y comprobaciones adicionales. Máximo 4 por ruta alternativa: cs/ut02/Ejercicio2/Ejercicio2_2.cs.
+
+======================================================================
+ACTIVIDAD 2.3 - CALIFICACIÓN: 4 / 5
+======================================================================
+Métodos y pruebas correctamente planteados, pero las instrucciones de nivel
+superior aparecen después de la clase. Deben ir antes de los tipos o dentro
+de Main para que compile. Máximo 4 por ruta alternativa:
+cs/ut02/Ejercicio3/actividad_2_3.cs.
+
+======================================================================
+ACTIVIDAD 2.4 - CALIFICACIÓN: 5 / 5
+======================================================================
+Métodos y pruebas correctos, admitiendo alternativas equivalentes.
+
+El contador jugadores y su incremento no se evalúan: el enunciado solo exige
+vincular la referencia al fichar.
+
+======================================================================
+ACTIVIDAD 2.5 - CALIFICACIÓN: 5 / 5
+======================================================================
+Métodos y pruebas correctos, admitiendo alternativas equivalentes.
+
+======================================================================
+ACTIVIDAD 2.6 - CALIFICACIÓN: 0 / 5
+======================================================================
+No se ha localizado trabajo evaluable de la actividad 2.6 tras revisar
+rutas, ramas, versiones y contenido del historial; la carpeta está ausente o
+contiene únicamente el proyecto inicial sin desarrollar.

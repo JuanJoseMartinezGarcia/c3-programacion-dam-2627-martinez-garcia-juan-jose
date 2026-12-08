@@ -1,0 +1,90 @@
+UT01 - FEEDBACK DE LAS ACTIVIDADES
+Alumno: Juan José Martínez García
+Grupo: DAM
+
+Las notas de cada actividad están expresadas sobre 5 puntos. Este documento
+recoge tus calificaciones y los comentarios de cada actividad.
+
+RESUMEN DE CALIFICACIONES
+------------------------
+Actividad 1.1: 5 / 5
+Actividad 1.2: 5 / 5
+Actividad 1.3: 4 / 5
+Actividad 1.4: 3 / 5
+Actividad 1.5: 4 / 5
+Actividad 1.6: sin calificación (opcional)
+Actividad 1.7: 4 / 5
+Actividad 1.8: 0 / 5
+Actividad 1.9: 0 / 5
+
+Media de las actividades: 6,25/10
+Media de 8 actividades con calificación, multiplicada por 2. La actividad
+1.6 solo se incluye cuando tiene nota; las actividades obligatorias no
+entregadas conservan su cero.
+
+======================================================================
+ACTIVIDAD 1.1 - CALIFICACIÓN: 5 / 5
+======================================================================
+Actividad correcta, sin incidencias que señalar.
+
+======================================================================
+ACTIVIDAD 1.2 - CALIFICACIÓN: 5 / 5
+======================================================================
+Actividad correcta, sin incidencias que señalar.
+
+======================================================================
+ACTIVIDAD 1.3 - CALIFICACIÓN: 4 / 5
+======================================================================
+Asigna el valor 1 a ANYO.
+
+======================================================================
+ACTIVIDAD 1.4 - CALIFICACIÓN: 3 / 5
+======================================================================
+Versión recuperada antes de sustituirse por la actividad 1.5: autoría solo
+con // y sin nombre del proyecto. En la prueba comentas la declaración de
+PI, pero mantienes su uso, en lugar de comentar la salida.
+
+Versión recuperada antes de sustituirse por la actividad 1.5: autoría solo
+con // y sin nombre del proyecto. En la prueba comentas la declaración de
+PI, pero mantienes su uso, en lugar de comentar la salida. Ruta:
+cs/ut01/Pruebas/Program.cs; máximo por ubicación: 4. Límite por fecha: 3;
+primer trabajo sustancial: 2026-10-08T19:59:14+02:00; primera solución
+publicada: 2026-09-28T18:34:05+02:00; diferencia real: 241 h 25 min 09 s.
+
+======================================================================
+ACTIVIDAD 1.5 - CALIFICACIÓN: 4 / 5
+======================================================================
+Apartado a: 5 / 5. Apartado b: 5 / 5. Ambos tienen el mismo peso.
+
+Ambos apartados correctos; se admiten los nombres alternativos de los
+archivos fuente.
+
+Ambos apartados correctos; se admiten los nombres alternativos de los
+archivos fuente. Máximo de 4 por ubicación alternativa: cs/ut01/Actividad
+1.5.a/Ejercicio.cs; cs/ut01/Actividad 1.5.b/Ejercicio.cs.
+
+======================================================================
+ACTIVIDAD 1.6 - CALIFICACIÓN: SIN CALIFICACIÓN (OPCIONAL)
+======================================================================
+No se ha localizado una entrega de esta actividad opcional. Se deja sin
+calificación y no se incluye en el cálculo de la media; no supone un cero.
+
+======================================================================
+ACTIVIDAD 1.7 - CALIFICACIÓN: 4 / 5
+======================================================================
+Operaciones y cinco comparaciones correctas, con variables bool y salidas.
+
+Operaciones y cinco comparaciones correctas, con variables bool y salidas.
+Máximo de 4 por ubicación alternativa: cs/ut01/Actividad 1.7/Ejercicio.cs.
+
+======================================================================
+ACTIVIDAD 1.8 - CALIFICACIÓN: 0 / 5
+======================================================================
+No se localiza trabajo de la actividad 1.8 en las ramas ni en el historial
+disponibles.
+
+======================================================================
+ACTIVIDAD 1.9 - CALIFICACIÓN: 0 / 5
+======================================================================
+No se ha localizado análisis propio evaluable en el repositorio ni en sus
+ramas e historial.
