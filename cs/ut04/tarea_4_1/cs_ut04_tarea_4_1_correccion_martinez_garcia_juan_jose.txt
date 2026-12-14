@@ -1,0 +1,66 @@
+CALIFICACIÓN TOTAL: 6,2 / 10 puntos
+
+Alumno: Juan José Martínez García
+Grupo: DAM
+Tarea: UT04 CS - Tarea 4.1
+
+DESGLOSE POR APARTADOS
+---------------------
+
+a) Propiedades automáticas de Agencia: 1 / 1
+Objetivos del apartado correctamente planteados.
+
+b) Titular y escritura privada: 1 / 1
+Objetivos del apartado correctamente planteados.
+
+c) Subtitulo: almacenamiento, lectura y validación: 0,55 / 1,5
+No declaras el atributo subtitulo; se reconoce el get y la intención de validar
+valor.Length, pero el identificador debe ser value y falta guardar valores válidos. La
+excepción está escrita con sintaxis inválida.
+
+d) Constructor de Agencia: 0,5 / 1
+Las asignaciones están planteadas, pero un constructor no lleva string antes de Agencia.
+
+e) Constructor de Publicacion y agencia vinculada: 1,05 / 1,5
+Titular está bien. agencia = agencia no guarda el objeto en el atributo: falta this.
+Subtitulo no se inicializa a cadena vacía; Contenido y Coste sí.
+
+f) PublicacionWeb, Visitas y constructor base: 1 / 1,5
+Herencia y Visitas correctas; faltan : base(titular, agencia) y su llamada válida. Se
+reconoce la inicialización de Visitas a cero.
+
+Constructor de la subclase: 0 / 0,5. El constructor de PublicacionWeb no invoca al
+constructor base mediante : base(titular, agencia). La sintaxis de un constructor
+ordinario y la inicialización aislada no acreditan este objetivo: aquí debe
+construirse la subclase reutilizando el constructor de su superclase.
+
+g) Coste y escritura protegida: 1 / 1
+Objetivos del apartado correctamente planteados.
+
+h) Exportar virtual/override, HTML y delegación: 0,1 / 1,5
+Hay un intento de caso html en la clase base, sin etiquetas, virtual ni override; falta
+la implementación en PublicacionWeb.
+
+SUMARIO DE OBSERVACIONES
+-----------------------
+
+Errores sintácticos y de declaración, y su solución:
+- Quita el tipo string delante del constructor Agencia.
+- Declara private string _subtitulo y sustituye valor por value. Escribe throw new
+  ArgumentException("mensaje");, sin corchetes.
+- PublicacionWeb debe invocar : base(titular, agencia).
+
+Otros aspectos y recomendaciones:
+- Cuida la nomenclatura vista en clase: PascalCase para clases, propiedades y métodos;
+  camelCase para parámetros y _camelCase para atributos privados. Mantén exactamente las
+  mismas mayúsculas, minúsculas y guiones bajos al declarar y utilizar cada miembro.
+  Revisa especialmente subtitulo/valor/value y el parámetro agencia, que oculta el
+  atributo.
+- Revisa la indentación de Agencia.cs, Publicacion.cs: alinea las llaves con su
+  declaración y utiliza una sangría uniforme para distinguir las instrucciones de cada
+  bloque.
+- Revisión estática: no se ha compilado ni ejecutado el código.
+FUENTES EVALUADAS
+cs/ut04/tarea_4_1/Agencia.cs
+cs/ut04/tarea_4_1/Publicacion.cs
+cs/ut04/tarea_4_1/PublicacionWeb.cs
