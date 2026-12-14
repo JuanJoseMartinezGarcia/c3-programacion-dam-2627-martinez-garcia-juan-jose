@@ -80,11 +80,11 @@ Máximo de 4 por ubicación alternativa: cs/ut01/Actividad 1.7/Ejercicio.cs.
 ======================================================================
 ACTIVIDAD 1.8 - CALIFICACIÓN: 0 / 5
 ======================================================================
-No se localiza trabajo de la actividad 1.8 en las ramas ni en el historial
-disponibles.
+No se ha localizado contenido correspondiente a las conversiones de esta actividad en
+las rutas, referencias e historial revisados.
 
 ======================================================================
 ACTIVIDAD 1.9 - CALIFICACIÓN: 0 / 5
 ======================================================================
-No se ha localizado análisis propio evaluable en el repositorio ni en sus
-ramas e historial.
+No se ha localizado contenido de TiendaOnline ni explicaciones relacionadas con la
+estructura de la aplicación en las rutas, referencias e historial revisados.
