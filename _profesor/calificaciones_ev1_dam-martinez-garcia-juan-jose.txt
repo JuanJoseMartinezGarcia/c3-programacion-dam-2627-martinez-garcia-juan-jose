@@ -1,0 +1,75 @@
+CALIFICACIONES DE ACTIVIDADES Y TAREAS
+Alumno: Juan José Martínez García
+Grupo: DAM
+Fecha: 14/12/2026
+
+Las notas se muestran como calificación / máxima.
+RA1 y RA2: la calificación procede únicamente de las actividades.
+RA3 y RA4: 30 % de actividades y 70 % de tareas.
+Peso de cada RA en la evaluación: RA1 11 %, RA2 11 %, RA3 45 % y RA4 33 %.
+
+Resultados de aprendizaje pendientes: RA3, RA4. La calificación de diciembre no podrá ser positiva, dado que hay RAs pendientes de superación.
+DICIEMBRE · Calificación de diciembre                            4,30 / 10,00
+
+DETALLE POR RESULTADO DE APRENDIZAJE
+------------------------------------------------------------------------
+
+RA1 Calificación · Resultado de aprendizaje 1                    6,25 / 10,00
+
+    UT01 Actividades · Media de actividades · UT01               6,25 / 10,00
+        UT01A01 · Compilación y depuración                       5,00 / 5,00
+        UT01A02 · Proyecto personalizado                         5,00 / 5,00
+        UT01A03 · Constantes                                     4,00 / 5,00
+        UT01A04 · Comentarios                                    3,00 / 5,00
+        UT01A05 · Variables y operaciones                        4,00 / 5,00
+        UT01A07 · Operadores y comparaciones                     4,00 / 5,00
+        UT01A08 · Conversiones de tipos                          0,00 / 5,00
+        UT01A09 · Análisis de una aplicación                     0,00 / 5,00
+
+RA2 Calificación · Resultado de aprendizaje 2                    7,00 / 10,00
+
+    UT02 Actividades · Media de actividades · UT02               7,00 / 10,00
+        UT02A01 · Objetos y cronómetro                           3,00 / 5,00
+        UT02A02 · Cuenta bancaria                                4,00 / 5,00
+        UT02A03 · Clase Persona                                  4,00 / 5,00
+        UT02A04 · Jugador y Equipo                               5,00 / 5,00
+        UT02A05 · Clase Producto                                 5,00 / 5,00
+        UT02A06 · Clase Libro                                    0,00 / 5,00
+
+RA3 Calificación2 · Resultado de aprendizaje 3                   3,13 / 10,00
+
+    UT03 Actividades · Media de actividades · UT03               9,09 / 10,00
+        UT03A01 · Comparar y ordenar números                     4,00 / 5,00
+        UT03A02 · Signo, paridad y múltiplos                     5,00 / 5,00
+        UT03A03 · Validar contraseñas                            5,00 / 5,00
+        UT03A04 · Valoraciones con switch                        5,00 / 5,00
+        UT03A05 · Recorrido con for                              5,00 / 5,00
+        UT03A06 · Sumatorio y producto                           5,00 / 5,00
+        UT03A07 · Positivos y media                              5,00 / 5,00
+        UT03A08 · Divisores                                      5,00 / 5,00
+        UT03A09 · Repetición de palabras                         5,00 / 5,00
+        UT03A10 · Recorte de cadenas                             4,50 / 5,00
+        UT03A11 · Tabla de multiplicar                           5,00 / 5,00
+        UT03INO01 · Arduino: semáforo                            5,00 / 5,00
+        UT03INO02 · Arduino: servomotor                          4,75 / 5,00
+        UT03INO03 · Arduino: intermitentes                       4,00 / 5,00
+        UT03INO04 · Arduino: reflejos                            5,00 / 5,00
+        UT03INO05 · Arduino: aparcamiento                        5,00 / 5,00
+        UT03INO06 · Arduino: metrónomo                           0,00 / 5,00
+
+    UT03 Tareas · Media de tareas · UT03                         3,13 / 10,00
+        UT03T01 · Tarea 1 · UT03                                 0,00 / 10,00
+        UT03T02 · Tarea 2 · UT03                                 6,25 / 10,00
+
+RA4 Calificación · Resultado de aprendizaje 4                    4,34 / 10,00
+
+    UT04 Actividades · Media de actividades · UT04               0,00 / 10,00
+        UT04A01 · Propiedades de Producto                        0,00 / 5,00
+        UT04A02 · Propiedades en cinco clases                    0,00 / 5,00
+        UT04A03 · Propiedades y validaciones                     0,00 / 5,00
+        UT04A04 · Constructores y sobrecargas                    0,00 / 5,00
+        UT04A05 · Herencia de clases                             0,00 / 5,00
+        UT04A06 · Herencia y constructores                       0,00 / 5,00
+
+    UT04 Tareas · Media de tareas · UT04                         6,20 / 10,00
+        UT404T01 · Tarea 1 · UT04                                6,20 / 10,00
