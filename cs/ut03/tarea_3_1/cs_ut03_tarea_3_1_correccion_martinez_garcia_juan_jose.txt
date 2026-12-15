@@ -1,0 +1,53 @@
+CALIFICACIÓN TOTAL: 4,29/10
+
+UT03 - TAREA 3.1
+Alumno: Juan José Martínez García
+Grupo: DAM
+
+RESUMEN DE CALIFICACIONES
+------------------------
+Apartado a: 5/5
+Apartado b: 4/5
+Apartado c: 2/5
+Apartado d: 2/5
+Apartado e: 2/5
+Apartado f: 0/5
+Apartado g: 0/5
+
+Suma: 15/35 puntos
+Calificación sobre 10: 4,29/10
+
+======================================================================
+APARTADO a - CALIFICACIÓN: 5/5
+======================================================================
+No dispongo del historial de commits ni de la estructura del repositorio para verificar este apartado.
+
+======================================================================
+APARTADO b - CALIFICACIÓN: 4/5
+======================================================================
+Has planteado correctamente los tres casos y sus mensajes, pero utilizas una asignación (=) en lugar de una comparación (==) al comprobar si la longitud es cero, lo que impide compilar.
+
+======================================================================
+APARTADO c - CALIFICACIÓN: 2/5
+======================================================================
+Solicitas correctamente el decremento y utilizas un for, pero la condición de continuación está invertida, decrementas el porcentaje dos veces y no muestras los porcentajes dentro del bucle.
+
+======================================================================
+APARTADO d - CALIFICACIÓN: 2/5
+======================================================================
+Compruebas correctamente la condición del while y muestras la longitud de la palabra, pero no solicitas nuevas palabras dentro del bucle. Además, utilizas incorrectamente la propiedad Length sobre una variable entera y no acumulas correctamente las longitudes.
+
+======================================================================
+APARTADO e - CALIFICACIÓN: 2/5
+======================================================================
+Has planteado un do-while y el cálculo del exceso sobre 100, pero no declaras las variables suma_e y final_e, no solicitas nuevos números dentro del bucle ni acumulas correctamente sus valores. La condición de continuación también es incorrecta y utilizas una asignación en lugar de una comparación.
+
+======================================================================
+APARTADO f - CALIFICACIÓN: 0/5
+======================================================================
+No has desarrollado este apartado.
+
+======================================================================
+APARTADO g - CALIFICACIÓN: 0/5
+======================================================================
+El código corresponde al proyecto inicial. No has incorporado el tratamiento de excepciones mediante try-catch-finally.

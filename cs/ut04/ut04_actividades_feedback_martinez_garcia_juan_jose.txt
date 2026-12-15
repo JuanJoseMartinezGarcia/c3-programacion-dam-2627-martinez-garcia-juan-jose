@@ -7,47 +7,41 @@ recoge tus calificaciones y los comentarios de las seis actividades.
 
 RESUMEN DE CALIFICACIONES
 ------------------------
-Actividad 4.1: 0 / 5
-Actividad 4.2: 0 / 5
-Actividad 4.3: 0 / 5
-Actividad 4.4: 0 / 5
-Actividad 4.5: 0 / 5
-Actividad 4.6: 0 / 5
+Actividad 4.1: 5 / 5
+Actividad 4.2: 5 / 5
+Actividad 4.3: 5 / 5
+Actividad 4.4: 5 / 5
+Actividad 4.5: 5 / 5
+Actividad 4.6: 5 / 5
 
-Media de las actividades: 0,00/10 (30% del RA4)
-
-======================================================================
-ACTIVIDAD 4.1 - CALIFICACIÓN: 0 / 5
-======================================================================
-Sin entrega evaluable localizada tras revisar rutas, ramas, historial y
-búsqueda de propiedades/Producto2 por contenido.
+Media de las actividades: 10,00/10 (30% del RA4)
 
 ======================================================================
-ACTIVIDAD 4.2 - CALIFICACIÓN: 0 / 5
+ACTIVIDAD 4.1 - CALIFICACIÓN: 5 / 5
 ======================================================================
-Sin transformación evaluable localizada tras revisar rutas, ramas, historial
-y búsqueda por contenido; los originales solos no acreditan la actividad.
+Has transformado los cinco atributos de Producto en atributos privados con propiedades públicas get/set. Los métodos conservan su funcionamiento utilizando las propiedades. Sin límite temporal: la entrega presenta diferencias de implementación respecto a la solución de referencia.
 
 ======================================================================
-ACTIVIDAD 4.3 - CALIFICACIÓN: 0 / 5
+ACTIVIDAD 4.2 - CALIFICACIÓN: 5 / 5
 ======================================================================
-Sin entrega evaluable localizada tras revisar rutas, ramas, historial y
-búsqueda por contenido.
+Las cinco clases están transformadas mediante atributos privados y propiedades públicas get/set. La relación Equipo2/Jugador2 es coherente y los métodos utilizan las propiedades correspondientes. Sin límite temporal: la entrega presenta diferencias de implementación respecto a la solución de referencia.
 
 ======================================================================
-ACTIVIDAD 4.4 - CALIFICACIÓN: 0 / 5
+ACTIVIDAD 4.3 - CALIFICACIÓN: 5 / 5
 ======================================================================
-Sin entrega evaluable localizada tras revisar rutas, ramas, historial y
-búsqueda por contenido.
+Has aplicado las propiedades automáticas y los setters privados solicitados. Producto valida longitud y existencias antes de asignar; Libro admite N, D y P. Las propiedades calculadas de Jugador y la comunicación Fichar/FicharPor están correctamente resueltas. Sin límite temporal: la entrega presenta diferencias de implementación respecto a la solución de referencia.
 
 ======================================================================
-ACTIVIDAD 4.5 - CALIFICACIÓN: 0 / 5
+ACTIVIDAD 4.4 - CALIFICACIÓN: 5 / 5
 ======================================================================
-Sin entrega evaluable localizada tras revisar rutas, ramas, historial y
-búsqueda de Contacto/Cliente/Empleado por contenido.
+Has implementado los constructores y sobrecargas de las seis clases. Se respetan los valores iniciales, las validaciones de Producto y Libro y el fichaje mediante equipo.Fichar(this), que actualiza también el contador del equipo. Sin límite temporal: la entrega presenta diferencias de implementación respecto a la solución de referencia.
 
 ======================================================================
-ACTIVIDAD 4.6 - CALIFICACIÓN: 0 / 5
+ACTIVIDAD 4.5 - CALIFICACIÓN: 5 / 5
 ======================================================================
-No se ha localizado una entrega de esta actividad tras comprobar rutas,
-referencias e historial y buscar por el contenido de las clases.
+Has declarado correctamente la jerarquía Contacto/Cliente/Empleado, sus propiedades y las firmas de los métodos. Las sobrescrituras reutilizan base.ObtenerInfo() y la actualización del sueldo es correcta. Sin límite temporal: la entrega presenta diferencias de implementación respecto a la solución de referencia.
+
+======================================================================
+ACTIVIDAD 4.6 - CALIFICACIÓN: 5 / 5
+======================================================================
+La jerarquía, las propiedades y los constructores de Vehiculo, Turismo y Microbus están correctamente implementados. Los constructores de las subclases delegan en base y Microbus.Alquilar reutiliza el cálculo heredado y añade la franquicia. Sin penalización por fecha ni semejanza en la actividad 4.6.
